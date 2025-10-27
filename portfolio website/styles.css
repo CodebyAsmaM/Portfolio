@@ -1,0 +1,251 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.headingcolor{
+  color: #003366;
+}
+
+.navbar-logo img{
+  width:50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #003366;
+}
+
+/* Styling for the navigation links */
+.nav-link {
+    position: relative;
+    padding: 10px 30px;
+    margin: 10px 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #333;
+    transition: color 0.3s ease;
+   
+}
+
+/* Hover effect: Change color and animate the line */
+.nav-link:hover,
+.nav-link.active {
+  color: #0c1a68;}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color:#0c1a68;
+    transition: width 0.3s ease;
+}
+
+/* Hover effect: Extend the line */
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/************ Hero Section Styles *****************/
+.hero-section {
+    background-image: url('images/heroimg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    color: #fff;
+}
+
+.hero-section h1 {
+  margin-left: 20%;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-section .subheading {
+  margin-left: 20%;
+
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+.bttn{
+  color: white;
+  border: none;
+  padding: 5px 20px;
+  margin-left: 20%;
+  background-color: rgb(70, 89, 173);
+}
+
+
+/****************** About us  Section Styles *******************/
+.about{
+
+}
+.about-heading{
+  text-align: center;
+  margin-top: 20px;
+}
+ .about-img{
+   
+  border: 2px solid white;
+
+} 
+p.text-justify {
+  word-spacing: 3px;
+    text-align: justify;
+}
+
+img {
+    border: 5px solid #ddd;
+}
+
+/************************* services  Section Styles ********************/
+.service-box {
+    /* border: 1px solid #ddd; */
+    border: none;
+    padding: 20px;
+    text-align: left;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+  .service{
+    margin-top: 20px;
+  }
+  .services{
+    background-color:  #dbdbe6;
+  
+  }
+  .service-icon {
+    font-size: 30px;
+    margin-right: 10px;
+    border: 2px solid rgb(166, 165, 173);
+    border-radius: 50%;
+    padding: 2px 6px;
+  }
+  .service-heading {
+    margin-bottom: 9px;
+    font-weight: bold;
+    display: inline-block;
+  }
+
+/* Portfolio  Section Styles */
+  .portfolio-box {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 2px #007bff;
+  }
+  .portfolio-box img {
+    width: 370px;
+    height: 250px;
+    border-radius: 8px;
+  
+  }
+
+/************************* Testimonial Section Styles **********************/
+.testimonials{
+  background-color: #dbdbe6;
+}
+.pd-6{
+  padding-top: 10px;
+}
+.testimonial-box {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transform: rotate(45deg); /* Rotate box by 45 degrees for diamond shape */
+  position: relative;
+  margin-bottom: 20px;
+  background-color: #0c1a68;
+  color: #fff;
+  overflow: hidden; /* Prevent text from spilling out */
+}
+
+.testimonial-text {
+  position: absolute; /* Keeps the text separate from the box's rotation */
+  transform: rotate(-45deg); /* Rotate the text back to be upright */
+  width: 100%; /* Ensures the text fills the box */
+  padding: 10px; /* Adds some padding to avoid cutting off text */
+  font-size: 30px;
+}
+.testimonial-text h4{
+font-weight: 700;
+
+}
+.testimonial-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+/* Adjust the position of alternating boxes */
+.testimonial-box:nth-child(2),
+.testimonial-box:nth-child(4) {
+   
+  margin-left: 200px;
+  margin-top: -70px;
+}
+
+.testimonial-box:nth-child(1),
+.testimonial-box:nth-child(3) {
+  margin-left: -80px;
+  margin-bottom: 20px; /* Adjust as needed for alignment */
+}
+
+
+/********************** contact Section Styles ********************/
+  input.form-control, textarea.form-control, button.btn {
+    border-radius: 50px;
+    background-color: #aeb9fa;
+}
+button.btn {
+  border-radius: 50px;
+ background-color:  #1a5897;
+}
+.area{
+  margin-left: 0px;
+}
+
+textarea.form-control {
+    resize: none;
+}
+
+.input-group-text {
+    background-color: transparent;
+    border: none;
+}
+
+button.btn {
+    font-size: 1.1rem;
+}
+.icon-inside-input {
+  left: 15px; /* Adjust this value to position the icon */
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888; /* Adjust icon color */
+  z-index: 1;
+  pointer-events: none; /* Prevent interaction with the icon */
+}
+
+.form-control {
+  padding-left: 40px; /* Make space for the icon */
+}
+/********************** contact Section Styles ********************/
+
+.footer {
+  background-color: #003366; /* Dark blue background color */
+  color: white; /* White text color */
+  padding: 20px 0; /* Padding for the footer */
+}
+
+.footer p {
+  margin: 0; /* Remove default margin */
+}

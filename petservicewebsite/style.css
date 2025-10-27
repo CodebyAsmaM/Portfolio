@@ -1,0 +1,337 @@
+body {
+  font-family: Arial, sans-serif;
+}
+/*************navbar start here***********************/
+.navbar {
+  background-color: #fafff9;
+  margin: 10px;
+  border-radius: 5px;
+  margin: 0 10px;
+  margin-top: 10px;
+  color: rgba(210, 105, 30, 1);
+}
+.logo {
+  color: #bf40bf;
+  font-weight: 700;
+}
+.logo img {
+  height: 40px;
+}
+.login-button {
+  border-radius: 5px;
+  background-color: rgba(210, 105, 30, 1);
+
+  color: white;
+  padding: 8px 40px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s background-color;
+}
+.login-button:hover {
+  background-color: #404dbf;
+  color: white;
+  text-decoration: none;
+}
+.navbar-toggler {
+  border: none;
+  font-size: 1.25rem;
+}
+.navbar-toggler:focus .btn-close:focus {
+  box-shadow: none;
+  outline: none;
+}
+.nav-link {
+  font-weight: 500;
+  transition: border-bottom 0.1s ease-in-out;
+}
+.nav-link:hover {
+  border-bottom: 2px solid rgba(210, 105, 30, 1);
+}
+.nav-link.active {
+  color: rgba(210, 105, 30, 1);
+}
+/*************navbar start here***********************/
+
+/************header section start here****************/
+.header-section {
+  background-color: rgba(210, 105, 30, 1);
+
+  color: white;
+  padding: 150px 0;
+  padding-bottom: 50px;
+  text-align: left;
+  position: relative;
+  z-index: 1; /* Ensure the header section is above the pseudo-element */
+}
+
+.header-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.header-section p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.header-section .btn {
+  margin-right: 10px;
+}
+
+.header-section .btnh {
+  color: rgba(210, 105, 30, 1);
+}
+.header-section .btnhh:hover {
+  color: rgba(210, 105, 30, 1);
+}
+.header-section .btnh:hover {
+  background-color: rgba(210, 105, 30, 1);
+  color: white;
+}
+/************header section start here****************/
+/************service section start here****************/
+.services-section {
+  background-color: #f8f9fa;
+  padding: 50px 0;
+  color: #00a8e8;
+}
+
+.service-box {
+  background-color: white;
+  padding: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+}
+
+.service-box h2 {
+  font-size: 1.25rem;
+  margin-bottom: 15px;
+}
+
+.service-box p {
+  font-size: 1rem;
+  color: #6c757d;
+}
+/************header section ends here****************/
+/************aboutus  section start here****************/
+#about {
+  background-color: #f8f9fa;
+}
+
+.about-image img {
+  width: 500px;
+  border-radius: 50%;
+}
+
+.about-content {
+  padding: 20px;
+}
+
+.about-content h2 {
+  font-weight: bold;
+}
+
+.about-content h3 {
+  font-size: 24px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.btn-primary {
+  background-color: white;
+  border-color: #00a8e8;
+  color: black;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+/************aboutus section ends  here****************/
+.colorchange {
+  color: rgba(210, 105, 30, 1);
+}
+/************testimonial section start here****************/
+
+.testimonial-section {
+  background-color: #f8f9fa;
+}
+
+.testimonial-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-text {
+  font-size: 0.9rem;
+}
+
+.testimonial-text .fas {
+  color: #ff7f00;
+}
+
+.rating .fas {
+  color: #ff7f00;
+}
+
+.working-plan-section {
+  background-color: #ffffff;
+}
+
+.working-plan-card {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.working-plan-card .icon {
+  font-size: 2rem;
+  color: #ff7f00;
+}
+
+.working-plan-card h1 {
+  font-size: 3rem;
+  color: #ff7f00;
+  opacity: 0.3;
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+}
+
+.working-plan-card h5 {
+  font-weight: bold;
+}
+
+.working-plan-card p {
+  font-size: 0.9rem;
+}
+
+/************header section ends here****************/
+
+/************team section start here****************/
+.team {
+  background: #f0e6ff;
+}
+
+.team h2 {
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+
+.team-member {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.team-member img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 15px;
+}
+
+.team-member h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.team-member p {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.team-member:hover {
+  background-color: rgba(210, 105, 30, 0.7);
+}
+/************team section ends here****************/
+/************contact section start here****************/
+.body1 {
+  height: 700px;
+  background: url("images/contact.jfif") no-repeat top center fixed;
+  background-size: cover;
+  background-color: #bf40bf;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 10px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.btn-submit {
+  background-color: rgba(210, 105, 30, 1) !important; 
+  border: none;
+
+}
+.btn-submit:hover {
+  background-color: rgb(204, 123, 65) !important;
+  border: none;
+}
+/************contact section ends here****************/
+/************footer section start here****************/
+
+footer {
+  background-color: #edf2f5;
+  color: rgba(210, 105, 30, 1);
+  padding-top: 20px;
+}
+
+footer address {
+  font-style: normal;
+}
+
+footer a {
+  font-weight: 600;
+  color:  rgba(210, 105, 30, 1);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: black;
+  text-decoration: none;
+}
+
+footer ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+footer ul li {
+  margin-bottom: 10px;
+}
+
+footer .list-inline-item {
+  margin-right: 10px;
+}
+
+footer .list-inline-item a {
+  color: #d2691e;
+  font-size: 24px;
+}
+
+footer .list-inline-item a:hover {
+  color: #d2691e;
+}
+.margin {
+  margin-top: 100px;
+}
+.footerbelow {
+  margin-top: 30px;
+}
+/************footer section ends here****************/
